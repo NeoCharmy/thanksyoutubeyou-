@@ -3,8 +3,7 @@ PLEASE READ THE FIRST NOTE OF THE VIDEO!
 
 https://youtu.be/hef58zIY_FY
 
-I will NEVER call any of these a "native" backport.
-you shouldn't too.
+even after all of that testing, I rather not call these a "native" backport.
 
 ##
 THE SOURCES:
